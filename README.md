@@ -142,7 +142,7 @@ Sales-Analytics-Dashboard-repo
 
 **Yehia Mahmoud**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-HANDLE)
+[![LinkedIn]([https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-HANDLE](https://www.linkedin.com/in/yehia-mahmoud-hamed-saeed-b3a46526a/))
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/Yehiama7moud)
 
 ---
